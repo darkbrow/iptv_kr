@@ -1,11 +1,11 @@
 {
   "SK": {
-    "UPDATED": "2026-12-08T15:12:55.764684",
+    "UPDATED": "2026-12-09T17:40:45.970787",
     "TOTAL": 0,
     "CHANNELS": []
   },
   "DAUM": {
-    "UPDATED": "2026-12-08T15:12:55.764695",
+    "UPDATED": "2026-12-09T17:40:45.970799",
     "TOTAL": 415,
     "CHANNELS": [
       { "Name": "KBS1", "ServiceId": "지상파 KBS1", "Category": "지상파" },
@@ -426,7 +426,7 @@
     ]
   },
   "NAVER": {
-    "UPDATED": "2026-12-08T15:12:55.764698",
+    "UPDATED": "2026-12-09T17:40:45.970803",
     "TOTAL": 473,
     "CHANNELS": [
       { "Name": "KBS1", "ServiceId": "814574", "Category": "지상파" },
@@ -905,7 +905,7 @@
     ]
   },
   "KBS": {
-    "UPDATED": "2026-12-08T15:12:55.764700",
+    "UPDATED": "2026-12-09T17:40:45.970805",
     "TOTAL": 79,
     "CHANNELS": [
       { "Name": "1TV", "ServiceId": "11", "Category": "KBS", "Icon_url": "https://padmin.static.kbs.co.kr/live/2025/2/3/1738538621612_433742.png" },
@@ -990,11 +990,10 @@
     ]
   },
   "MBC": {
-    "UPDATED": "2026-12-08T15:12:55.764702",
-    "TOTAL": 10,
+    "UPDATED": "2026-12-09T17:40:45.970806",
+    "TOTAL": 9,
     "CHANNELS": [
       { "Name": "MBC", "ServiceId": "MBC", "Category": "TV" },
-      { "Name": "표준FM", "ServiceId": "FM", "Category": "RADIO" },
       { "Name": "표준FM", "ServiceId": "FM", "Category": "RADIO" },
       { "Name": "FM4U", "ServiceId": "FM4U", "Category": "RADIO" },
       { "Name": "MBC every1", "ServiceId": "P_everyone", "Category": "MBCPLUS" },
@@ -1006,7 +1005,7 @@
     ]
   },
   "SBS": {
-    "UPDATED": "2026-12-08T15:12:55.764703",
+    "UPDATED": "2026-12-09T17:40:45.970807",
     "TOTAL": 11,
     "CHANNELS": [
       { "Name": "SBS", "ServiceId": "S01", "Category": "TV" },
