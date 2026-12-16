@@ -5,9 +5,9 @@
   <channel id="GS MY SHOP">
     <display-name>GS MY SHOP</display-name>
     <display-name>SK</display-name>
-    <display-name>999</display-name>
-    <display-name>999 GS MY SHOP</display-name>
-    <display-name>999 SK</display-name>
+    <display-name>31</display-name>
+    <display-name>31 GS MY SHOP</display-name>
+    <display-name>31 SK</display-name>
   </channel>
   <channel id="현대홈쇼핑+Shop">
     <display-name>현대홈쇼핑+Shop</display-name>
@@ -47,9 +47,9 @@
   <channel id="W쇼핑">
     <display-name>W쇼핑</display-name>
     <display-name>SK</display-name>
-    <display-name>37</display-name>
-    <display-name>37 W쇼핑</display-name>
-    <display-name>37 SK</display-name>
+    <display-name>999</display-name>
+    <display-name>999 W쇼핑</display-name>
+    <display-name>999 SK</display-name>
   </channel>
   <channel id="CJ온스타일">
     <display-name>CJ온스타일</display-name>
@@ -373,11 +373,11 @@
     <display-name>39 KBC 광주방송</display-name>
     <display-name>39 NAVER</display-name>
   </channel>
-  <channel id="TJB 대전방송">
-    <display-name>TJB 대전방송</display-name>
+  <channel id="TJB">
+    <display-name>TJB</display-name>
     <display-name>NAVER</display-name>
     <display-name>40</display-name>
-    <display-name>40 TJB 대전방송</display-name>
+    <display-name>40 TJB</display-name>
     <display-name>40 NAVER</display-name>
   </channel>
   <channel id="KNN 부산경남방송">
@@ -10655,150 +10655,158 @@
     </rating>
   </programme>
   <programme start="20261217052000 +0900" stop="20261217061500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">가전</title>
-    <desc lang="ko">가전
+    <title lang="ko">쥬베라 마사지건</title>
+    <desc lang="ko">쥬베라 마사지건
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217061500 +0900" stop="20261217081500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">퀸즈 라운지</title>
-    <desc lang="ko">퀸즈 라운지
+    <title lang="ko">퀸즈라운지</title>
+    <desc lang="ko">퀸즈라운지
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217081500 +0900" stop="20261217092500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">뷰티</title>
-    <desc lang="ko">뷰티
+    <title lang="ko">세인트프랑 링클크림</title>
+    <desc lang="ko">세인트프랑 링클크림
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217092500 +0900" stop="20261217102500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">패션잡화</title>
-    <desc lang="ko">패션잡화
+    <title lang="ko">한국중앙금거래소 24K 주얼리</title>
+    <desc lang="ko">한국중앙금거래소 24K 주얼리
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217102500 +0900" stop="20261217113500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">Hit &amp; Best</title>
-    <desc lang="ko">Hit &amp; Best
+    <title lang="ko">메시제이 / 디아루체</title>
+    <desc lang="ko">메시제이 / 디아루체
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217113500 +0900" stop="20261217131500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">패션</title>
-    <desc lang="ko">패션
+    <title lang="ko">머리티얼랩 / 에바큐브 / 이상봉 에디션</title>
+    <desc lang="ko">머리티얼랩 / 에바큐브 / 이상봉 에디션
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217131500 +0900" stop="20261217140500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">금융</title>
-    <desc lang="ko">금융
+    <title lang="ko">신한라이프 케어받는 암보험</title>
+    <desc lang="ko">신한라이프 케어받는 암보험
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217140500 +0900" stop="20261217145500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">건강식품</title>
-    <desc lang="ko">건강식품
+    <title lang="ko">더 현대적인 비에날씬</title>
+    <desc lang="ko">더 현대적인 비에날씬
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217145500 +0900" stop="20261217154500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">가전</title>
-    <desc lang="ko">가전
+    <title lang="ko">삼성 건조기</title>
+    <desc lang="ko">삼성 건조기
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217154500 +0900" stop="20261217163500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">일반식품</title>
-    <desc lang="ko">일반식품
+    <title lang="ko">보은 햇 건대추</title>
+    <desc lang="ko">보은 햇 건대추
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217163500 +0900" stop="20261217173000 +0900" channel="현대홈쇼핑">
-    <title lang="ko">건강식품</title>
-    <desc lang="ko">건강식품
+    <title lang="ko">뉴트리코어 DEM</title>
+    <desc lang="ko">뉴트리코어 DEM
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217173000 +0900" stop="20261217183000 +0900" channel="현대홈쇼핑">
-    <title lang="ko">일반식품</title>
-    <desc lang="ko">일반식품
+    <title lang="ko">애플하우스 떡볶이</title>
+    <desc lang="ko">애플하우스 떡볶이
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217183000 +0900" stop="20261217193500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">리빙</title>
-    <desc lang="ko">리빙
+    <title lang="ko">비비덴트 칫솔</title>
+    <desc lang="ko">비비덴트 칫솔
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217193500 +0900" stop="20261217204500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">뷰티</title>
-    <desc lang="ko">뷰티
+    <title lang="ko">프라우카 비오캄 크림</title>
+    <desc lang="ko">프라우카 비오캄 크림
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217204500 +0900" stop="20261217214500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">패션잡화</title>
-    <desc lang="ko">패션잡화
+    <title lang="ko">한민 18K 주얼리</title>
+    <desc lang="ko">한민 18K 주얼리
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217214500 +0900" stop="20261217225500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">뷰티</title>
-    <desc lang="ko">뷰티
+    <title lang="ko">세인트프랑 링클크림</title>
+    <desc lang="ko">세인트프랑 링클크림
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217225500 +0900" stop="20261217235500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">리빙</title>
-    <desc lang="ko">리빙
+    <title lang="ko">위프 고체 탈취제</title>
+    <desc lang="ko">위프 고체 탈취제
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217235500 +0900" stop="20261218010000 +0900" channel="현대홈쇼핑">
-    <title lang="ko">Hit &amp; Best</title>
-    <desc lang="ko">Hit &amp; Best
+    <title lang="ko">머티리얼랩 / 올라카일리</title>
+    <desc lang="ko">머티리얼랩 / 올라카일리
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218010000 +0900" stop="20261218052000 +0900" channel="현대홈쇼핑">
+  <programme start="20261218010000 +0900" stop="20261218031000 +0900" channel="현대홈쇼핑">
+    <title lang="ko">다시보는 인기상품</title>
+    <desc lang="ko">다시보는 인기상품
+등급 : 전체 관람가</desc>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261218031000 +0900" stop="20261218052000 +0900" channel="현대홈쇼핑">
     <title lang="ko">다시보는 인기상품</title>
     <desc lang="ko">다시보는 인기상품
 등급 : 전체 관람가</desc>
@@ -10807,24 +10815,24 @@
     </rating>
   </programme>
   <programme start="20261218052000 +0900" stop="20261218061500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">금융</title>
-    <desc lang="ko">금융
+    <title lang="ko">AIA 파워100치매보험</title>
+    <desc lang="ko">AIA 파워100치매보험
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261218061500 +0900" stop="20261218071500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">패션</title>
-    <desc lang="ko">패션
+    <title lang="ko">이상봉 에디션</title>
+    <desc lang="ko">이상봉 에디션
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261218071500 +0900" stop="20261218081500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">주방</title>
-    <desc lang="ko">주방
+    <title lang="ko">한국제일도 칼</title>
+    <desc lang="ko">한국제일도 칼
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
@@ -10839,96 +10847,96 @@
     </rating>
   </programme>
   <programme start="20261218102500 +0900" stop="20261218113500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">건강식품</title>
-    <desc lang="ko">건강식품
+    <title lang="ko">데이즈온 파라다이스그레인 버닝</title>
+    <desc lang="ko">데이즈온 파라다이스그레인 버닝
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261218113500 +0900" stop="20261218123500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">건강식품</title>
-    <desc lang="ko">건강식품
+    <title lang="ko">팔레오 당근주스</title>
+    <desc lang="ko">팔레오 당근주스
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261218123500 +0900" stop="20261218133500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">뷰티</title>
-    <desc lang="ko">뷰티
+    <title lang="ko">AHC 아이크림</title>
+    <desc lang="ko">AHC 아이크림
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261218133500 +0900" stop="20261218143500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">건강식품</title>
-    <desc lang="ko">건강식품
+    <title lang="ko">주영 하스카프베리</title>
+    <desc lang="ko">주영 하스카프베리
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261218143500 +0900" stop="20261218153000 +0900" channel="현대홈쇼핑">
-    <title lang="ko">일반식품</title>
-    <desc lang="ko">일반식품
+    <title lang="ko">임실치즈</title>
+    <desc lang="ko">임실치즈
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261218153000 +0900" stop="20261218163000 +0900" channel="현대홈쇼핑">
-    <title lang="ko">건강식품</title>
-    <desc lang="ko">건강식품
+    <title lang="ko">종근당 아임비타 마그네슘</title>
+    <desc lang="ko">종근당 아임비타 마그네슘
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261218163000 +0900" stop="20261218173000 +0900" channel="현대홈쇼핑">
-    <title lang="ko">주방</title>
-    <desc lang="ko">주방
+    <title lang="ko">킴스쿡 냄비</title>
+    <desc lang="ko">킴스쿡 냄비
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261218173000 +0900" stop="20261218183000 +0900" channel="현대홈쇼핑">
-    <title lang="ko">레포츠</title>
-    <desc lang="ko">레포츠
+    <title lang="ko">에스카다스포츠</title>
+    <desc lang="ko">에스카다스포츠
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261218183000 +0900" stop="20261218193000 +0900" channel="현대홈쇼핑">
-    <title lang="ko">패션잡화</title>
-    <desc lang="ko">패션잡화
+    <title lang="ko">슈올즈 솔레미오부츠</title>
+    <desc lang="ko">슈올즈 솔레미오부츠
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261218193000 +0900" stop="20261218204500 +0900" channel="현대홈쇼핑">
-    <title lang="ko">뷰티</title>
-    <desc lang="ko">뷰티
+    <title lang="ko">세인트프랑 팩트</title>
+    <desc lang="ko">세인트프랑 팩트
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261218204500 +0900" stop="20261218214000 +0900" channel="현대홈쇼핑">
-    <title lang="ko">건강식품</title>
-    <desc lang="ko">건강식품
+    <title lang="ko">더 현대적인 비에날씬</title>
+    <desc lang="ko">더 현대적인 비에날씬
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261218214000 +0900" stop="20261218224000 +0900" channel="현대홈쇼핑">
-    <title lang="ko">리빙</title>
-    <desc lang="ko">리빙
+    <title lang="ko">조선호텔 침구</title>
+    <desc lang="ko">조선호텔 침구
 등급 : 전체 관람가</desc>
     <rating system="KR">
       <value>전체 관람가</value>
@@ -10942,7 +10950,15 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261219011000 +0900" stop="20261219052000 +0900" channel="현대홈쇼핑">
+  <programme start="20261219011000 +0900" stop="20261219031000 +0900" channel="현대홈쇼핑">
+    <title lang="ko">다시보는 인기상품</title>
+    <desc lang="ko">다시보는 인기상품
+등급 : 전체 관람가</desc>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261219031000 +0900" stop="20261219052000 +0900" channel="현대홈쇼핑">
     <title lang="ko">다시보는 인기상품</title>
     <desc lang="ko">다시보는 인기상품
 등급 : 전체 관람가</desc>
@@ -28878,24 +28894,12 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216070000 +0900" stop="20261216083000 +0900" channel="국회방송">
+  <programme start="20261216070000 +0900" stop="20261216090000 +0900" channel="국회방송">
     <title lang="ko">의정중계 하이라이트</title>
     <sub-title lang="ko">섬진강 하류 염해피해 대책마련 국회 정책 토론회(12.10)</sub-title>
     <desc lang="ko">의정중계 하이라이트
 부제 : 섬진강 하류 염해피해 대책마련 국회 정책 토론회(12.10)
 등급 : 전체 관람가</desc>
-    <rating system="KR">
-      <value>전체 관람가</value>
-    </rating>
-  </programme>
-  <programme start="20261216083000 +0900" stop="20261216090000 +0900" channel="국회방송">
-    <title lang="ko">현장 리포트 &lt;다시 쓰는 지방살이&gt; (재)</title>
-    <sub-title lang="ko">가슴 철렁한 출렁다리 시대</sub-title>
-    <desc lang="ko">현장 리포트 &lt;다시 쓰는 지방살이&gt; (재)
-부제 : 가슴 철렁한 출렁다리 시대
-방송 : 재방송
-등급 : 전체 관람가</desc>
-    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
@@ -29228,10 +29232,22 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217070000 +0900" stop="20261217083000 +0900" channel="국회방송">
+  <programme start="20261217070000 +0900" stop="20261217082000 +0900" channel="국회방송">
     <title lang="ko">의정중계 하이라이트</title>
+    <sub-title lang="ko">실종 골든타임 사수를 위한 긴급구조 위치 측위 체계 혁신 토론회(12.15)</sub-title>
     <desc lang="ko">의정중계 하이라이트
+부제 : 실종 골든타임 사수를 위한 긴급구조 위치 측위 체계 혁신 토론회(12.15)
 등급 : 전체 관람가</desc>
+    <rating system="KR">
+      <value>전체 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261217082000 +0900" stop="20261217083000 +0900" channel="국회방송">
+    <title lang="ko">헌법을 만나다 내 인생의 1조 1항 (재)</title>
+    <desc lang="ko">헌법을 만나다 내 인생의 1조 1항 (재)
+방송 : 재방송
+등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
@@ -29284,9 +29300,9 @@
   </programme>
   <programme start="20261217121000 +0900" stop="20261217130000 +0900" channel="국회방송">
     <title lang="ko">세계테마기행 2 (재)</title>
-    <sub-title lang="ko">볼수록 볼리비아 4부</sub-title>
+    <sub-title lang="ko">눈부신 나날들 이탈리아 1부</sub-title>
     <desc lang="ko">세계테마기행 2 (재)
-부제 : 볼수록 볼리비아 4부
+부제 : 눈부신 나날들 이탈리아 1부
 방송 : 재방송
 등급 : 전체 관람가</desc>
     <previously-shown />
@@ -33414,7 +33430,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217020400 +0900" stop="20261217040000 +0900" channel="NBS한국농업방송">
+  <programme start="20261217020400 +0900" stop="20261217040700 +0900" channel="NBS한국농업방송">
     <title lang="ko">낙찰! 가락동 라이브</title>
     <desc lang="ko">낙찰! 가락동 라이브
 등급 : 전체 관람가</desc>
@@ -33422,7 +33438,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217040000 +0900" stop="20261217050000 +0900" channel="NBS한국농업방송">
+  <programme start="20261217040700 +0900" stop="20261217050400 +0900" channel="NBS한국농업방송">
     <title lang="ko">리얼귀농스토리 나는 농부다 스페셜</title>
     <desc lang="ko">리얼귀농스토리 나는 농부다 스페셜
 등급 : 전체 관람가</desc>
@@ -33430,7 +33446,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217050000 +0900" stop="20261217053000 +0900" channel="NBS한국농업방송">
+  <programme start="20261217050400 +0900" stop="20261217053900 +0900" channel="NBS한국농업방송">
     <title lang="ko">나를 찾는 마음여행 ASMR 시즌2</title>
     <desc lang="ko">나를 찾는 마음여행 ASMR 시즌2
 등급 : 전체 관람가</desc>
@@ -33438,15 +33454,17 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217053000 +0900" stop="20261217060000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">트립 인 코리아 시즌8</title>
-    <desc lang="ko">트립 인 코리아 시즌8
+  <programme start="20261217053900 +0900" stop="20261217060400 +0900" channel="NBS한국농업방송">
+    <title lang="ko">트립 인 코리아 시즌8 (재)</title>
+    <desc lang="ko">트립 인 코리아 시즌8 (재)
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217060000 +0900" stop="20261217063000 +0900" channel="NBS한국농업방송">
+  <programme start="20261217060400 +0900" stop="20261217063800 +0900" channel="NBS한국농업방송">
     <title lang="ko">NBS 투데이 플러스</title>
     <desc lang="ko">NBS 투데이 플러스
 등급 : 전체 관람가</desc>
@@ -33454,31 +33472,37 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217063000 +0900" stop="20261217073000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">공감다큐 러빙2 스페셜</title>
-    <desc lang="ko">공감다큐 러빙2 스페셜
+  <programme start="20261217063800 +0900" stop="20261217073000 +0900" channel="NBS한국농업방송">
+    <title lang="ko">공감다큐 러빙2 스페셜 (재)</title>
+    <desc lang="ko">공감다큐 러빙2 스페셜 (재)
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217073000 +0900" stop="20261217080000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">역전의 부자농부</title>
-    <desc lang="ko">역전의 부자농부
+  <programme start="20261217073000 +0900" stop="20261217080400 +0900" channel="NBS한국농업방송">
+    <title lang="ko">역전의 부자농부 (재)</title>
+    <desc lang="ko">역전의 부자농부 (재)
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217080000 +0900" stop="20261217090000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">리얼귀농스토리 나는 농부다 스페셜</title>
-    <desc lang="ko">리얼귀농스토리 나는 농부다 스페셜
+  <programme start="20261217080400 +0900" stop="20261217090000 +0900" channel="NBS한국농업방송">
+    <title lang="ko">리얼귀농스토리 나는 농부다 스페셜 (재)</title>
+    <desc lang="ko">리얼귀농스토리 나는 농부다 스페셜 (재)
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217090000 +0900" stop="20261217093000 +0900" channel="NBS한국농업방송">
+  <programme start="20261217090000 +0900" stop="20261217092900 +0900" channel="NBS한국농업방송">
     <title lang="ko">NBS 투데이 플러스</title>
     <desc lang="ko">NBS 투데이 플러스
 등급 : 전체 관람가</desc>
@@ -33486,7 +33510,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217093000 +0900" stop="20261217100000 +0900" channel="NBS한국농업방송">
+  <programme start="20261217092900 +0900" stop="20261217100400 +0900" channel="NBS한국농업방송">
     <title lang="ko">귀농다큐 살어리랏다</title>
     <desc lang="ko">귀농다큐 살어리랏다
 등급 : 전체 관람가</desc>
@@ -33494,31 +33518,37 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217100000 +0900" stop="20261217110000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">우리들의 행복공식</title>
-    <desc lang="ko">우리들의 행복공식
+  <programme start="20261217100400 +0900" stop="20261217110200 +0900" channel="NBS한국농업방송">
+    <title lang="ko">우리들의 행복공식 (재)</title>
+    <desc lang="ko">우리들의 행복공식 (재)
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217110000 +0900" stop="20261217113000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">역전의 부자농부</title>
-    <desc lang="ko">역전의 부자농부
+  <programme start="20261217110200 +0900" stop="20261217113400 +0900" channel="NBS한국농업방송">
+    <title lang="ko">역전의 부자농부 (재)</title>
+    <desc lang="ko">역전의 부자농부 (재)
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217113000 +0900" stop="20261217120000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">트립 인 코리아 시즌8</title>
-    <desc lang="ko">트립 인 코리아 시즌8
+  <programme start="20261217113400 +0900" stop="20261217120000 +0900" channel="NBS한국농업방송">
+    <title lang="ko">트립 인 코리아 시즌8 (재)</title>
+    <desc lang="ko">트립 인 코리아 시즌8 (재)
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217120000 +0900" stop="20261217123000 +0900" channel="NBS한국농업방송">
+  <programme start="20261217120000 +0900" stop="20261217123800 +0900" channel="NBS한국농업방송">
     <title lang="ko">NBS 투데이 플러스</title>
     <desc lang="ko">NBS 투데이 플러스
 등급 : 전체 관람가</desc>
@@ -33526,31 +33556,37 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217123000 +0900" stop="20261217133000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">리얼귀농스토리 나는 농부다 스페셜</title>
-    <desc lang="ko">리얼귀농스토리 나는 농부다 스페셜
+  <programme start="20261217123800 +0900" stop="20261217133100 +0900" channel="NBS한국농업방송">
+    <title lang="ko">리얼귀농스토리 나는 농부다 스페셜 (재)</title>
+    <desc lang="ko">리얼귀농스토리 나는 농부다 스페셜 (재)
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217133000 +0900" stop="20261217143000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">어디든 간대호</title>
-    <desc lang="ko">어디든 간대호
+  <programme start="20261217133100 +0900" stop="20261217142900 +0900" channel="NBS한국농업방송">
+    <title lang="ko">어디든 간대호 (재)</title>
+    <desc lang="ko">어디든 간대호 (재)
+방송 : 재방송
 등급 : 15세 이상 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217143000 +0900" stop="20261217150000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">역전의 부자농부</title>
-    <desc lang="ko">역전의 부자농부
+  <programme start="20261217142900 +0900" stop="20261217150100 +0900" channel="NBS한국농업방송">
+    <title lang="ko">역전의 부자농부 (재)</title>
+    <desc lang="ko">역전의 부자농부 (재)
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217150000 +0900" stop="20261217153000 +0900" channel="NBS한국농업방송">
+  <programme start="20261217150100 +0900" stop="20261217153100 +0900" channel="NBS한국농업방송">
     <title lang="ko">리얼귀농스토리 나는 농부다</title>
     <sub-title lang="ko">1부</sub-title>
     <desc lang="ko">리얼귀농스토리 나는 농부다
@@ -33560,7 +33596,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217153000 +0900" stop="20261217160000 +0900" channel="NBS한국농업방송">
+  <programme start="20261217153100 +0900" stop="20261217160500 +0900" channel="NBS한국농업방송">
     <title lang="ko">리얼귀농스토리 나는 농부다</title>
     <sub-title lang="ko">2부</sub-title>
     <desc lang="ko">리얼귀농스토리 나는 농부다
@@ -33570,27 +33606,31 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217160000 +0900" stop="20261217163000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">공감다큐 러빙 3</title>
+  <programme start="20261217160500 +0900" stop="20261217163800 +0900" channel="NBS한국농업방송">
+    <title lang="ko">공감다큐 러빙 3 (재)</title>
     <sub-title lang="ko">1부</sub-title>
-    <desc lang="ko">공감다큐 러빙 3
+    <desc lang="ko">공감다큐 러빙 3 (재)
 부제 : 1부
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217163000 +0900" stop="20261217170000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">공감다큐 러빙 3</title>
+  <programme start="20261217163800 +0900" stop="20261217170400 +0900" channel="NBS한국농업방송">
+    <title lang="ko">공감다큐 러빙 3 (재)</title>
     <sub-title lang="ko">2부</sub-title>
-    <desc lang="ko">공감다큐 러빙 3
+    <desc lang="ko">공감다큐 러빙 3 (재)
 부제 : 2부
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217170000 +0900" stop="20261217173000 +0900" channel="NBS한국농업방송">
+  <programme start="20261217170400 +0900" stop="20261217173100 +0900" channel="NBS한국농업방송">
     <title lang="ko">트립 인 코리아 시즌8</title>
     <desc lang="ko">트립 인 코리아 시즌8
 등급 : 전체 관람가</desc>
@@ -33598,23 +33638,27 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217173000 +0900" stop="20261217180000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">촌스럽고 자연스래</title>
-    <desc lang="ko">촌스럽고 자연스래
+  <programme start="20261217173100 +0900" stop="20261217180000 +0900" channel="NBS한국농업방송">
+    <title lang="ko">촌스럽고 자연스래 (재)</title>
+    <desc lang="ko">촌스럽고 자연스래 (재)
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
   <programme start="20261217180000 +0900" stop="20261217190000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">김석훈의 어! 여기봐라</title>
-    <desc lang="ko">김석훈의 어! 여기봐라
+    <title lang="ko">김석훈의 어! 여기봐라 (재)</title>
+    <desc lang="ko">김석훈의 어! 여기봐라 (재)
+방송 : 재방송
 등급 : 15세 이상 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217190000 +0900" stop="20261217200000 +0900" channel="NBS한국농업방송">
+  <programme start="20261217190000 +0900" stop="20261217195800 +0900" channel="NBS한국농업방송">
     <title lang="ko">리얼귀농스토리 나는 농부다 스페셜</title>
     <desc lang="ko">리얼귀농스토리 나는 농부다 스페셜
 등급 : 전체 관람가</desc>
@@ -33622,23 +33666,27 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217200000 +0900" stop="20261217210000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">어디든 간대호</title>
-    <desc lang="ko">어디든 간대호
+  <programme start="20261217195800 +0900" stop="20261217205600 +0900" channel="NBS한국농업방송">
+    <title lang="ko">어디든 간대호 (재)</title>
+    <desc lang="ko">어디든 간대호 (재)
+방송 : 재방송
 등급 : 15세 이상 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217210000 +0900" stop="20261217213000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">역전의 부자농부</title>
-    <desc lang="ko">역전의 부자농부
+  <programme start="20261217205600 +0900" stop="20261217213000 +0900" channel="NBS한국농업방송">
+    <title lang="ko">역전의 부자농부 (재)</title>
+    <desc lang="ko">역전의 부자농부 (재)
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217213000 +0900" stop="20261217220000 +0900" channel="NBS한국농업방송">
+  <programme start="20261217213000 +0900" stop="20261217220700 +0900" channel="NBS한국농업방송">
     <title lang="ko">NBS 투데이 플러스</title>
     <desc lang="ko">NBS 투데이 플러스
 등급 : 전체 관람가</desc>
@@ -33646,15 +33694,17 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217220000 +0900" stop="20261217230000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">나 혼자 여행지도, 어디GO 시즌3</title>
-    <desc lang="ko">나 혼자 여행지도, 어디GO 시즌3
+  <programme start="20261217220700 +0900" stop="20261217225700 +0900" channel="NBS한국농업방송">
+    <title lang="ko">나 혼자 여행지도, 어디GO 시즌3 (재)</title>
+    <desc lang="ko">나 혼자 여행지도, 어디GO 시즌3 (재)
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217230000 +0900" stop="20261218000000 +0900" channel="NBS한국농업방송">
+  <programme start="20261217225700 +0900" stop="20261217235400 +0900" channel="NBS한국농업방송">
     <title lang="ko">극한탐험 위기의 현장들</title>
     <desc lang="ko">극한탐험 위기의 현장들
 등급 : 15세 이상 관람가</desc>
@@ -33662,23 +33712,27 @@
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218000000 +0900" stop="20261218010000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">리얼귀농스토리 나는 농부다 스페셜</title>
-    <desc lang="ko">리얼귀농스토리 나는 농부다 스페셜
+  <programme start="20261217235400 +0900" stop="20261218005700 +0900" channel="NBS한국농업방송">
+    <title lang="ko">리얼귀농스토리 나는 농부다 스페셜 (재)</title>
+    <desc lang="ko">리얼귀농스토리 나는 농부다 스페셜 (재)
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218010000 +0900" stop="20261218020000 +0900" channel="NBS한국농업방송">
-    <title lang="ko">역전의 부자농부 플러스</title>
-    <desc lang="ko">역전의 부자농부 플러스
+  <programme start="20261218005700 +0900" stop="20261218020200 +0900" channel="NBS한국농업방송">
+    <title lang="ko">역전의 부자농부 플러스 (재)</title>
+    <desc lang="ko">역전의 부자농부 플러스 (재)
+방송 : 재방송
 등급 : 전체 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218020000 +0900" stop="20261218040000 +0900" channel="NBS한국농업방송">
+  <programme start="20261218020200 +0900" stop="20261218040000 +0900" channel="NBS한국농업방송">
     <title lang="ko">낙찰! 가락동 라이브</title>
     <desc lang="ko">낙찰! 가락동 라이브
 등급 : 전체 관람가</desc>
@@ -34746,7 +34800,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216220000 +0900" stop="20261216232000 +0900" channel="TV조선">
+  <programme start="20261216220000 +0900" stop="20261216225000 +0900" channel="TV조선">
     <title lang="ko">스피드퀸</title>
     <sub-title lang="ko">1부</sub-title>
     <desc lang="ko">스피드퀸
@@ -34756,12 +34810,32 @@
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216232000 +0900" stop="20261217003000 +0900" channel="TV조선">
+  <programme start="20261216225000 +0900" stop="20261216231000 +0900" channel="TV조선">
     <title lang="ko">스피드퀸</title>
     <sub-title lang="ko">2부</sub-title>
     <desc lang="ko">스피드퀸
 부제 : 2부
 등급 : 15세 이상 관람가</desc>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216231000 +0900" stop="20261216235000 +0900" channel="TV조선">
+    <title lang="ko">스피드퀸</title>
+    <sub-title lang="ko">3부</sub-title>
+    <desc lang="ko">스피드퀸
+부제 : 3부
+등급 : 15세 이상 관람가</desc>
+    <rating system="KR">
+      <value>15세 이상 관람가</value>
+    </rating>
+  </programme>
+  <programme start="20261216235000 +0900" stop="20261217003000 +0900" channel="TV조선">
+    <title lang="ko">백반기행 특별판 (재)</title>
+    <desc lang="ko">백반기행 특별판 (재)
+방송 : 재방송
+등급 : 15세 이상 관람가</desc>
+    <previously-shown />
     <rating system="KR">
       <value>15세 이상 관람가</value>
     </rating>
@@ -51959,11 +52033,9 @@
     </rating>
   </programme>
   <programme start="20261216130000 +0900" stop="20261216140000 +0900" channel="KBC 광주방송">
-    <title lang="ko">보석이네 건강 수다 (재)</title>
-    <desc lang="ko">보석이네 건강 수다 (재)
-방송 : 재방송
+    <title lang="ko">보석이네 건강 수다</title>
+    <desc lang="ko">보석이네 건강 수다
 등급 : 12세 이상 관람가</desc>
-    <previously-shown />
     <rating system="KR">
       <value>12세 이상 관람가</value>
     </rating>
@@ -52574,7 +52646,7 @@
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216002000 +0900" stop="20261216005000 +0900" channel="TJB 대전방송">
+  <programme start="20261216002000 +0900" stop="20261216005000 +0900" channel="TJB">
     <title lang="ko">나이트라인</title>
     <desc lang="ko">나이트라인
 등급 : 전체 관람가</desc>
@@ -52582,7 +52654,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216005000 +0900" stop="20261216015000 +0900" channel="TJB 대전방송">
+  <programme start="20261216005000 +0900" stop="20261216015000 +0900" channel="TJB">
     <title lang="ko">투데이 스페셜</title>
     <desc lang="ko">투데이 스페셜
 등급 : 전체 관람가</desc>
@@ -52590,7 +52662,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216015000 +0900" stop="20261216050000 +0900" channel="TJB 대전방송">
+  <programme start="20261216015000 +0900" stop="20261216050000 +0900" channel="TJB">
     <title lang="ko">방송 시간이 아닙니다(5시부터 방송 예정)</title>
     <desc lang="ko">방송 시간이 아닙니다(5시부터 방송 예정)
 등급 : 전체 관람가</desc>
@@ -52598,7 +52670,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216050000 +0900" stop="20261216060000 +0900" channel="TJB 대전방송">
+  <programme start="20261216050000 +0900" stop="20261216060000 +0900" channel="TJB">
     <title lang="ko">투데이 (재)</title>
     <desc lang="ko">투데이 (재)
 방송 : 재방송
@@ -52608,7 +52680,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216060000 +0900" stop="20261216062500 +0900" channel="TJB 대전방송">
+  <programme start="20261216060000 +0900" stop="20261216062500 +0900" channel="TJB">
     <title lang="ko">모닝와이드</title>
     <sub-title lang="ko">1부</sub-title>
     <desc lang="ko">모닝와이드
@@ -52618,7 +52690,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216062500 +0900" stop="20261216071000 +0900" channel="TJB 대전방송">
+  <programme start="20261216062500 +0900" stop="20261216071000 +0900" channel="TJB">
     <title lang="ko">모닝와이드</title>
     <sub-title lang="ko">2부</sub-title>
     <desc lang="ko">모닝와이드
@@ -52628,7 +52700,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216071000 +0900" stop="20261216074000 +0900" channel="TJB 대전방송">
+  <programme start="20261216071000 +0900" stop="20261216074000 +0900" channel="TJB">
     <title lang="ko">TJB 아침뉴스</title>
     <desc lang="ko">TJB 아침뉴스
 등급 : 전체 관람가</desc>
@@ -52636,7 +52708,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216074000 +0900" stop="20261216084000 +0900" channel="TJB 대전방송">
+  <programme start="20261216074000 +0900" stop="20261216084000 +0900" channel="TJB">
     <title lang="ko">모닝와이드</title>
     <sub-title lang="ko">3부</sub-title>
     <desc lang="ko">모닝와이드
@@ -52646,7 +52718,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216084000 +0900" stop="20261216085000 +0900" channel="TJB 대전방송">
+  <programme start="20261216084000 +0900" stop="20261216085000 +0900" channel="TJB">
     <title lang="ko">맨 인 블랙박스</title>
     <desc lang="ko">맨 인 블랙박스
 등급 : 15세 이상 관람가</desc>
@@ -52654,7 +52726,7 @@
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216085000 +0900" stop="20261216095500 +0900" channel="TJB 대전방송">
+  <programme start="20261216085000 +0900" stop="20261216095500 +0900" channel="TJB">
     <title lang="ko">좋은아침</title>
     <desc lang="ko">좋은아침
 등급 : 12세 이상 관람가</desc>
@@ -52662,7 +52734,7 @@
       <value>12세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216095500 +0900" stop="20261216102000 +0900" channel="TJB 대전방송">
+  <programme start="20261216095500 +0900" stop="20261216102000 +0900" channel="TJB">
     <title lang="ko">SBS 10 뉴스</title>
     <desc lang="ko">SBS 10 뉴스
 등급 : 전체 관람가</desc>
@@ -52670,7 +52742,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216102000 +0900" stop="20261216103000 +0900" channel="TJB 대전방송">
+  <programme start="20261216102000 +0900" stop="20261216103000 +0900" channel="TJB">
     <title lang="ko">TJB 뉴스</title>
     <desc lang="ko">TJB 뉴스
 등급 : 전체 관람가</desc>
@@ -52678,7 +52750,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216103000 +0900" stop="20261216110000 +0900" channel="TJB 대전방송">
+  <programme start="20261216103000 +0900" stop="20261216110000 +0900" channel="TJB">
     <title lang="ko">요리조리 맛있는 수업</title>
     <desc lang="ko">요리조리 맛있는 수업
 등급 : 7세 이상 관람가</desc>
@@ -52686,7 +52758,7 @@
       <value>7세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216110000 +0900" stop="20261216120000 +0900" channel="TJB 대전방송">
+  <programme start="20261216110000 +0900" stop="20261216120000 +0900" channel="TJB">
     <title lang="ko">열린TV 시청자 세상</title>
     <desc lang="ko">열린TV 시청자 세상
 등급 : 전체 관람가</desc>
@@ -52694,7 +52766,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216120000 +0900" stop="20261216122000 +0900" channel="TJB 대전방송">
+  <programme start="20261216120000 +0900" stop="20261216122000 +0900" channel="TJB">
     <title lang="ko">SBS 12 뉴스</title>
     <desc lang="ko">SBS 12 뉴스
 등급 : 전체 관람가</desc>
@@ -52702,7 +52774,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216122000 +0900" stop="20261216124500 +0900" channel="TJB 대전방송">
+  <programme start="20261216122000 +0900" stop="20261216124500 +0900" channel="TJB">
     <title lang="ko">민방 네트워크 뉴스</title>
     <desc lang="ko">민방 네트워크 뉴스
 등급 : 전체 관람가</desc>
@@ -52710,7 +52782,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216124500 +0900" stop="20261216130000 +0900" channel="TJB 대전방송">
+  <programme start="20261216124500 +0900" stop="20261216130000 +0900" channel="TJB">
     <title lang="ko">호텔페니</title>
     <desc lang="ko">호텔페니
 등급 : 전체 관람가</desc>
@@ -52718,17 +52790,15 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216130000 +0900" stop="20261216140000 +0900" channel="TJB 대전방송">
-    <title lang="ko">보석이네 건강 수다 (재)</title>
-    <desc lang="ko">보석이네 건강 수다 (재)
-방송 : 재방송
+  <programme start="20261216130000 +0900" stop="20261216140000 +0900" channel="TJB">
+    <title lang="ko">보석이네 건강 수다</title>
+    <desc lang="ko">보석이네 건강 수다
 등급 : 12세 이상 관람가</desc>
-    <previously-shown />
     <rating system="KR">
       <value>12세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216140000 +0900" stop="20261216153000 +0900" channel="TJB 대전방송">
+  <programme start="20261216140000 +0900" stop="20261216153000 +0900" channel="TJB">
     <title lang="ko">뉴스브리핑</title>
     <desc lang="ko">뉴스브리핑
 등급 : 전체 관람가</desc>
@@ -52736,7 +52806,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216153000 +0900" stop="20261216160000 +0900" channel="TJB 대전방송">
+  <programme start="20261216153000 +0900" stop="20261216160000 +0900" channel="TJB">
     <title lang="ko">애니갤러리</title>
     <desc lang="ko">애니갤러리
 등급 : 12세 이상 관람가</desc>
@@ -52744,7 +52814,7 @@
       <value>12세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216160000 +0900" stop="20261216170000 +0900" channel="TJB 대전방송">
+  <programme start="20261216160000 +0900" stop="20261216170000 +0900" channel="TJB">
     <title lang="ko">좋은아침 스페셜</title>
     <desc lang="ko">좋은아침 스페셜
 등급 : 12세 이상 관람가</desc>
@@ -52752,7 +52822,7 @@
       <value>12세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216170000 +0900" stop="20261216171000 +0900" channel="TJB 대전방송">
+  <programme start="20261216170000 +0900" stop="20261216171000 +0900" channel="TJB">
     <title lang="ko">TJB 뉴스</title>
     <desc lang="ko">TJB 뉴스
 등급 : 전체 관람가</desc>
@@ -52760,7 +52830,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216171000 +0900" stop="20261216181000 +0900" channel="TJB 대전방송">
+  <programme start="20261216171000 +0900" stop="20261216181000 +0900" channel="TJB">
     <title lang="ko">전국 TOP10 가요쇼 (재)</title>
     <desc lang="ko">전국 TOP10 가요쇼 (재)
 방송 : 재방송
@@ -52770,7 +52840,7 @@
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216181000 +0900" stop="20261216190000 +0900" channel="TJB 대전방송">
+  <programme start="20261216181000 +0900" stop="20261216190000 +0900" channel="TJB">
     <title lang="ko">리얼귀농스토리 나는 농부다 (재)</title>
     <desc lang="ko">리얼귀농스토리 나는 농부다 (재)
 방송 : 재방송
@@ -52780,7 +52850,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216190000 +0900" stop="20261216195000 +0900" channel="TJB 대전방송">
+  <programme start="20261216190000 +0900" stop="20261216195000 +0900" channel="TJB">
     <title lang="ko">TJB 생방송 투데이</title>
     <desc lang="ko">TJB 생방송 투데이
 등급 : 전체 관람가</desc>
@@ -52788,7 +52858,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216195000 +0900" stop="20261216203000 +0900" channel="TJB 대전방송">
+  <programme start="20261216195000 +0900" stop="20261216203000 +0900" channel="TJB">
     <title lang="ko">SBS 8 뉴스</title>
     <desc lang="ko">SBS 8 뉴스
 등급 : 전체 관람가</desc>
@@ -52796,7 +52866,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216203000 +0900" stop="20261216205500 +0900" channel="TJB 대전방송">
+  <programme start="20261216203000 +0900" stop="20261216205500 +0900" channel="TJB">
     <title lang="ko">TJB 8 뉴스</title>
     <desc lang="ko">TJB 8 뉴스
 등급 : 전체 관람가</desc>
@@ -52804,7 +52874,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216205500 +0900" stop="20261216210000 +0900" channel="TJB 대전방송">
+  <programme start="20261216205500 +0900" stop="20261216210000 +0900" channel="TJB">
     <title lang="ko">TJB AI 날씨와 생활</title>
     <desc lang="ko">TJB AI 날씨와 생활
 등급 : 전체 관람가</desc>
@@ -52812,7 +52882,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216210000 +0900" stop="20261216221000 +0900" channel="TJB 대전방송">
+  <programme start="20261216210000 +0900" stop="20261216221000 +0900" channel="TJB">
     <title lang="ko">나인 투 식스</title>
     <desc lang="ko">나인 투 식스
 등급 : 15세 이상 관람가</desc>
@@ -52820,7 +52890,7 @@
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216221000 +0900" stop="20261216233000 +0900" channel="TJB 대전방송">
+  <programme start="20261216221000 +0900" stop="20261216233000 +0900" channel="TJB">
     <title lang="ko">영재발굴단 더 사이언티스트</title>
     <desc lang="ko">영재발굴단 더 사이언티스트
 등급 : 전체 관람가</desc>
@@ -52828,7 +52898,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261216233000 +0900" stop="20261217000000 +0900" channel="TJB 대전방송">
+  <programme start="20261216233000 +0900" stop="20261217000000 +0900" channel="TJB">
     <title lang="ko">나이트라인</title>
     <desc lang="ko">나이트라인
 등급 : 전체 관람가</desc>
@@ -52836,7 +52906,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217000000 +0900" stop="20261217003000 +0900" channel="TJB 대전방송">
+  <programme start="20261217000000 +0900" stop="20261217003000 +0900" channel="TJB">
     <title lang="ko">세상에서 가장 아름다운 여행 스페셜</title>
     <desc lang="ko">세상에서 가장 아름다운 여행 스페셜
 등급 : 전체 관람가</desc>
@@ -52844,7 +52914,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217003000 +0900" stop="20261217013000 +0900" channel="TJB 대전방송">
+  <programme start="20261217003000 +0900" stop="20261217013000 +0900" channel="TJB">
     <title lang="ko">역전다방</title>
     <desc lang="ko">역전다방
 등급 : 전체 관람가</desc>
@@ -52852,7 +52922,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217013000 +0900" stop="20261217050000 +0900" channel="TJB 대전방송">
+  <programme start="20261217013000 +0900" stop="20261217050000 +0900" channel="TJB">
     <title lang="ko">방송 시간이 아닙니다(5시부터 방송 예정)</title>
     <desc lang="ko">방송 시간이 아닙니다(5시부터 방송 예정)
 등급 : 전체 관람가</desc>
@@ -52860,7 +52930,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217050000 +0900" stop="20261217060000 +0900" channel="TJB 대전방송">
+  <programme start="20261217050000 +0900" stop="20261217060000 +0900" channel="TJB">
     <title lang="ko">지적인 잡담 (재)</title>
     <desc lang="ko">지적인 잡담 (재)
 방송 : 재방송
@@ -52870,7 +52940,7 @@
       <value>12세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217060000 +0900" stop="20261217062500 +0900" channel="TJB 대전방송">
+  <programme start="20261217060000 +0900" stop="20261217062500 +0900" channel="TJB">
     <title lang="ko">모닝와이드</title>
     <sub-title lang="ko">1부</sub-title>
     <desc lang="ko">모닝와이드
@@ -52880,7 +52950,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217062500 +0900" stop="20261217071000 +0900" channel="TJB 대전방송">
+  <programme start="20261217062500 +0900" stop="20261217071000 +0900" channel="TJB">
     <title lang="ko">모닝와이드</title>
     <sub-title lang="ko">2부</sub-title>
     <desc lang="ko">모닝와이드
@@ -52890,7 +52960,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217071000 +0900" stop="20261217074000 +0900" channel="TJB 대전방송">
+  <programme start="20261217071000 +0900" stop="20261217074000 +0900" channel="TJB">
     <title lang="ko">TJB 아침뉴스</title>
     <desc lang="ko">TJB 아침뉴스
 등급 : 전체 관람가</desc>
@@ -52898,7 +52968,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217074000 +0900" stop="20261217084000 +0900" channel="TJB 대전방송">
+  <programme start="20261217074000 +0900" stop="20261217084000 +0900" channel="TJB">
     <title lang="ko">모닝와이드</title>
     <sub-title lang="ko">3부</sub-title>
     <desc lang="ko">모닝와이드
@@ -52908,7 +52978,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217084000 +0900" stop="20261217085000 +0900" channel="TJB 대전방송">
+  <programme start="20261217084000 +0900" stop="20261217085000 +0900" channel="TJB">
     <title lang="ko">맨 인 블랙박스</title>
     <desc lang="ko">맨 인 블랙박스
 등급 : 15세 이상 관람가</desc>
@@ -52916,7 +52986,7 @@
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217085000 +0900" stop="20261217095500 +0900" channel="TJB 대전방송">
+  <programme start="20261217085000 +0900" stop="20261217095500 +0900" channel="TJB">
     <title lang="ko">좋은아침</title>
     <desc lang="ko">좋은아침
 등급 : 12세 이상 관람가</desc>
@@ -52924,7 +52994,7 @@
       <value>12세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217095500 +0900" stop="20261217102000 +0900" channel="TJB 대전방송">
+  <programme start="20261217095500 +0900" stop="20261217102000 +0900" channel="TJB">
     <title lang="ko">SBS 10 뉴스</title>
     <desc lang="ko">SBS 10 뉴스
 등급 : 전체 관람가</desc>
@@ -52932,7 +53002,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217102000 +0900" stop="20261217103000 +0900" channel="TJB 대전방송">
+  <programme start="20261217102000 +0900" stop="20261217103000 +0900" channel="TJB">
     <title lang="ko">TJB 뉴스</title>
     <desc lang="ko">TJB 뉴스
 등급 : 전체 관람가</desc>
@@ -52940,7 +53010,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217103000 +0900" stop="20261217110000 +0900" channel="TJB 대전방송">
+  <programme start="20261217103000 +0900" stop="20261217110000 +0900" channel="TJB">
     <title lang="ko">꾸러기 탐구생활</title>
     <desc lang="ko">꾸러기 탐구생활
 등급 : 7세 이상 관람가</desc>
@@ -52948,7 +53018,7 @@
       <value>7세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217110000 +0900" stop="20261217120000 +0900" channel="TJB 대전방송">
+  <programme start="20261217110000 +0900" stop="20261217120000 +0900" channel="TJB">
     <title lang="ko">말하는 몸</title>
     <desc lang="ko">말하는 몸
 등급 : 12세 이상 관람가</desc>
@@ -52956,7 +53026,7 @@
       <value>12세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217120000 +0900" stop="20261217122000 +0900" channel="TJB 대전방송">
+  <programme start="20261217120000 +0900" stop="20261217122000 +0900" channel="TJB">
     <title lang="ko">SBS 12 뉴스</title>
     <desc lang="ko">SBS 12 뉴스
 등급 : 전체 관람가</desc>
@@ -52964,7 +53034,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217122000 +0900" stop="20261217124500 +0900" channel="TJB 대전방송">
+  <programme start="20261217122000 +0900" stop="20261217124500 +0900" channel="TJB">
     <title lang="ko">민방 네트워크 뉴스</title>
     <desc lang="ko">민방 네트워크 뉴스
 등급 : 전체 관람가</desc>
@@ -52972,7 +53042,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217124500 +0900" stop="20261217130000 +0900" channel="TJB 대전방송">
+  <programme start="20261217124500 +0900" stop="20261217130000 +0900" channel="TJB">
     <title lang="ko">뽀로로와 친구들</title>
     <desc lang="ko">뽀로로와 친구들
 등급 : 전체 관람가</desc>
@@ -52980,7 +53050,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217130000 +0900" stop="20261217140000 +0900" channel="TJB 대전방송">
+  <programme start="20261217130000 +0900" stop="20261217140000 +0900" channel="TJB">
     <title lang="ko">건강한가요 (재)</title>
     <desc lang="ko">건강한가요 (재)
 방송 : 재방송
@@ -52990,7 +53060,7 @@
       <value>12세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217140000 +0900" stop="20261217153000 +0900" channel="TJB 대전방송">
+  <programme start="20261217140000 +0900" stop="20261217153000 +0900" channel="TJB">
     <title lang="ko">뉴스브리핑</title>
     <desc lang="ko">뉴스브리핑
 등급 : 전체 관람가</desc>
@@ -52998,7 +53068,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217153000 +0900" stop="20261217160000 +0900" channel="TJB 대전방송">
+  <programme start="20261217153000 +0900" stop="20261217160000 +0900" channel="TJB">
     <title lang="ko">지구는 생명이다</title>
     <desc lang="ko">지구는 생명이다
 등급 : 전체 관람가</desc>
@@ -53006,7 +53076,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217160000 +0900" stop="20261217170000 +0900" channel="TJB 대전방송">
+  <programme start="20261217160000 +0900" stop="20261217170000 +0900" channel="TJB">
     <title lang="ko">화첩기행 (재)</title>
     <desc lang="ko">화첩기행 (재)
 방송 : 재방송
@@ -53016,7 +53086,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217170000 +0900" stop="20261217171000 +0900" channel="TJB 대전방송">
+  <programme start="20261217170000 +0900" stop="20261217171000 +0900" channel="TJB">
     <title lang="ko">TJB 뉴스</title>
     <desc lang="ko">TJB 뉴스
 등급 : 전체 관람가</desc>
@@ -53024,7 +53094,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217171000 +0900" stop="20261217181000 +0900" channel="TJB 대전방송">
+  <programme start="20261217171000 +0900" stop="20261217181000 +0900" channel="TJB">
     <title lang="ko">네모세모</title>
     <desc lang="ko">네모세모
 등급 : 12세 이상 관람가</desc>
@@ -53032,7 +53102,7 @@
       <value>12세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217181000 +0900" stop="20261217183500 +0900" channel="TJB 대전방송">
+  <programme start="20261217181000 +0900" stop="20261217183500 +0900" channel="TJB">
     <title lang="ko">로컬청년스타</title>
     <desc lang="ko">로컬청년스타
 등급 : 전체 관람가</desc>
@@ -53040,7 +53110,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217183500 +0900" stop="20261217190000 +0900" channel="TJB 대전방송">
+  <programme start="20261217183500 +0900" stop="20261217190000 +0900" channel="TJB">
     <title lang="ko">메디컬 플러스</title>
     <desc lang="ko">메디컬 플러스
 등급 : 전체 관람가</desc>
@@ -53048,7 +53118,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217190000 +0900" stop="20261217195000 +0900" channel="TJB 대전방송">
+  <programme start="20261217190000 +0900" stop="20261217195000 +0900" channel="TJB">
     <title lang="ko">뉴스헌터스</title>
     <desc lang="ko">뉴스헌터스
 등급 : 전체 관람가</desc>
@@ -53056,7 +53126,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217195000 +0900" stop="20261217203000 +0900" channel="TJB 대전방송">
+  <programme start="20261217195000 +0900" stop="20261217203000 +0900" channel="TJB">
     <title lang="ko">SBS 8 뉴스</title>
     <desc lang="ko">SBS 8 뉴스
 등급 : 전체 관람가</desc>
@@ -53064,7 +53134,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217203000 +0900" stop="20261217205500 +0900" channel="TJB 대전방송">
+  <programme start="20261217203000 +0900" stop="20261217205500 +0900" channel="TJB">
     <title lang="ko">TJB 8 뉴스</title>
     <desc lang="ko">TJB 8 뉴스
 등급 : 전체 관람가</desc>
@@ -53072,7 +53142,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217205500 +0900" stop="20261217210000 +0900" channel="TJB 대전방송">
+  <programme start="20261217205500 +0900" stop="20261217210000 +0900" channel="TJB">
     <title lang="ko">TJB AI 날씨와 생활</title>
     <desc lang="ko">TJB AI 날씨와 생활
 등급 : 전체 관람가</desc>
@@ -53080,7 +53150,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217210000 +0900" stop="20261217221000 +0900" channel="TJB 대전방송">
+  <programme start="20261217210000 +0900" stop="20261217221000 +0900" channel="TJB">
     <title lang="ko">나인 투 식스</title>
     <desc lang="ko">나인 투 식스
 등급 : 15세 이상 관람가</desc>
@@ -53088,7 +53158,7 @@
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217221000 +0900" stop="20261217234000 +0900" channel="TJB 대전방송">
+  <programme start="20261217221000 +0900" stop="20261217234000 +0900" channel="TJB">
     <title lang="ko">꼬리에 꼬리를 무는 그날 이야기</title>
     <desc lang="ko">꼬리에 꼬리를 무는 그날 이야기
 등급 : 15세 이상 관람가</desc>
@@ -53096,7 +53166,7 @@
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261217234000 +0900" stop="20261218001000 +0900" channel="TJB 대전방송">
+  <programme start="20261217234000 +0900" stop="20261218001000 +0900" channel="TJB">
     <title lang="ko">나이트라인</title>
     <desc lang="ko">나이트라인
 등급 : 전체 관람가</desc>
@@ -53104,7 +53174,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218001000 +0900" stop="20261218011000 +0900" channel="TJB 대전방송">
+  <programme start="20261218001000 +0900" stop="20261218011000 +0900" channel="TJB">
     <title lang="ko">열린예술무대 뒤란</title>
     <desc lang="ko">열린예술무대 뒤란
 등급 : 15세 이상 관람가</desc>
@@ -53112,7 +53182,7 @@
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218011000 +0900" stop="20261218050000 +0900" channel="TJB 대전방송">
+  <programme start="20261218011000 +0900" stop="20261218050000 +0900" channel="TJB">
     <title lang="ko">방송 시간이 아닙니다(5시부터 방송 예정)</title>
     <desc lang="ko">방송 시간이 아닙니다(5시부터 방송 예정)
 등급 : 전체 관람가</desc>
@@ -53120,7 +53190,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218050000 +0900" stop="20261218060000 +0900" channel="TJB 대전방송">
+  <programme start="20261218050000 +0900" stop="20261218060000 +0900" channel="TJB">
     <title lang="ko">히든카드 (재)</title>
     <desc lang="ko">히든카드 (재)
 방송 : 재방송
@@ -53130,7 +53200,7 @@
       <value>12세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218060000 +0900" stop="20261218062500 +0900" channel="TJB 대전방송">
+  <programme start="20261218060000 +0900" stop="20261218062500 +0900" channel="TJB">
     <title lang="ko">모닝와이드</title>
     <sub-title lang="ko">1부</sub-title>
     <desc lang="ko">모닝와이드
@@ -53140,7 +53210,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218062500 +0900" stop="20261218071000 +0900" channel="TJB 대전방송">
+  <programme start="20261218062500 +0900" stop="20261218071000 +0900" channel="TJB">
     <title lang="ko">모닝와이드</title>
     <sub-title lang="ko">2부</sub-title>
     <desc lang="ko">모닝와이드
@@ -53150,7 +53220,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218071000 +0900" stop="20261218074000 +0900" channel="TJB 대전방송">
+  <programme start="20261218071000 +0900" stop="20261218074000 +0900" channel="TJB">
     <title lang="ko">TJB 아침뉴스</title>
     <desc lang="ko">TJB 아침뉴스
 등급 : 전체 관람가</desc>
@@ -53158,7 +53228,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218074000 +0900" stop="20261218084000 +0900" channel="TJB 대전방송">
+  <programme start="20261218074000 +0900" stop="20261218084000 +0900" channel="TJB">
     <title lang="ko">모닝와이드</title>
     <sub-title lang="ko">3부</sub-title>
     <desc lang="ko">모닝와이드
@@ -53168,7 +53238,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218084000 +0900" stop="20261218085000 +0900" channel="TJB 대전방송">
+  <programme start="20261218084000 +0900" stop="20261218085000 +0900" channel="TJB">
     <title lang="ko">맨 인 블랙박스</title>
     <desc lang="ko">맨 인 블랙박스
 등급 : 15세 이상 관람가</desc>
@@ -53176,7 +53246,7 @@
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218085000 +0900" stop="20261218095500 +0900" channel="TJB 대전방송">
+  <programme start="20261218085000 +0900" stop="20261218095500 +0900" channel="TJB">
     <title lang="ko">좋은아침</title>
     <desc lang="ko">좋은아침
 등급 : 12세 이상 관람가</desc>
@@ -53184,7 +53254,7 @@
       <value>12세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218095500 +0900" stop="20261218120000 +0900" channel="TJB 대전방송">
+  <programme start="20261218095500 +0900" stop="20261218120000 +0900" channel="TJB">
     <title lang="ko">2026 SBS 희망TV 특별 생방송 기부로 바꾸는 행복한 내일</title>
     <desc lang="ko">2026 SBS 희망TV 특별 생방송 기부로 바꾸는 행복한 내일
 등급 : 전체 관람가</desc>
@@ -53192,7 +53262,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218120000 +0900" stop="20261218122000 +0900" channel="TJB 대전방송">
+  <programme start="20261218120000 +0900" stop="20261218122000 +0900" channel="TJB">
     <title lang="ko">SBS 12 뉴스</title>
     <desc lang="ko">SBS 12 뉴스
 등급 : 전체 관람가</desc>
@@ -53200,7 +53270,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218122000 +0900" stop="20261218124500 +0900" channel="TJB 대전방송">
+  <programme start="20261218122000 +0900" stop="20261218124500 +0900" channel="TJB">
     <title lang="ko">민방 네트워크 뉴스</title>
     <desc lang="ko">민방 네트워크 뉴스
 등급 : 전체 관람가</desc>
@@ -53208,7 +53278,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218124500 +0900" stop="20261218130000 +0900" channel="TJB 대전방송">
+  <programme start="20261218124500 +0900" stop="20261218130000 +0900" channel="TJB">
     <title lang="ko">뽀롱뽀롱 뽀로로 시즌9</title>
     <desc lang="ko">뽀롱뽀롱 뽀로로 시즌9
 등급 : 전체 관람가</desc>
@@ -53216,7 +53286,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218130000 +0900" stop="20261218140000 +0900" channel="TJB 대전방송">
+  <programme start="20261218130000 +0900" stop="20261218140000 +0900" channel="TJB">
     <title lang="ko">보석이네 건강 수다 (재)</title>
     <desc lang="ko">보석이네 건강 수다 (재)
 방송 : 재방송
@@ -53226,7 +53296,7 @@
       <value>12세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218140000 +0900" stop="20261218150000 +0900" channel="TJB 대전방송">
+  <programme start="20261218140000 +0900" stop="20261218150000 +0900" channel="TJB">
     <title lang="ko">뉴스브리핑</title>
     <desc lang="ko">뉴스브리핑
 등급 : 전체 관람가</desc>
@@ -53234,7 +53304,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218150000 +0900" stop="20261218160000 +0900" channel="TJB 대전방송">
+  <programme start="20261218150000 +0900" stop="20261218160000 +0900" channel="TJB">
     <title lang="ko">세 개의 시선 (재)</title>
     <desc lang="ko">세 개의 시선 (재)
 방송 : 재방송
@@ -53244,7 +53314,7 @@
       <value>12세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218160000 +0900" stop="20261218170000 +0900" channel="TJB 대전방송">
+  <programme start="20261218160000 +0900" stop="20261218170000 +0900" channel="TJB">
     <title lang="ko">좋은아침 스페셜</title>
     <desc lang="ko">좋은아침 스페셜
 등급 : 12세 이상 관람가</desc>
@@ -53252,7 +53322,7 @@
       <value>12세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218170000 +0900" stop="20261218171000 +0900" channel="TJB 대전방송">
+  <programme start="20261218170000 +0900" stop="20261218171000 +0900" channel="TJB">
     <title lang="ko">TJB 뉴스</title>
     <desc lang="ko">TJB 뉴스
 등급 : 전체 관람가</desc>
@@ -53260,7 +53330,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218171000 +0900" stop="20261218180000 +0900" channel="TJB 대전방송">
+  <programme start="20261218171000 +0900" stop="20261218180000 +0900" channel="TJB">
     <title lang="ko">여행에 진심 스페셜 (재)</title>
     <desc lang="ko">여행에 진심 스페셜 (재)
 방송 : 재방송
@@ -53270,7 +53340,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218180000 +0900" stop="20261218183000 +0900" channel="TJB 대전방송">
+  <programme start="20261218180000 +0900" stop="20261218183000 +0900" channel="TJB">
     <title lang="ko">명가 기업의 DNA</title>
     <desc lang="ko">명가 기업의 DNA
 등급 : 전체 관람가</desc>
@@ -53278,7 +53348,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218183000 +0900" stop="20261218190000 +0900" channel="TJB 대전방송">
+  <programme start="20261218183000 +0900" stop="20261218190000 +0900" channel="TJB">
     <title lang="ko">리더 X 당신의 한끼</title>
     <sub-title lang="ko">대덕구청장</sub-title>
     <desc lang="ko">리더 X 당신의 한끼
@@ -53288,7 +53358,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218190000 +0900" stop="20261218195000 +0900" channel="TJB 대전방송">
+  <programme start="20261218190000 +0900" stop="20261218195000 +0900" channel="TJB">
     <title lang="ko">2026 충청권 우수중소기업&amp;로컬푸드 박람회</title>
     <desc lang="ko">2026 충청권 우수중소기업&amp;로컬푸드 박람회
 등급 : 전체 관람가</desc>
@@ -53296,7 +53366,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218195000 +0900" stop="20261218202500 +0900" channel="TJB 대전방송">
+  <programme start="20261218195000 +0900" stop="20261218202500 +0900" channel="TJB">
     <title lang="ko">SBS 8 뉴스</title>
     <desc lang="ko">SBS 8 뉴스
 등급 : 전체 관람가</desc>
@@ -53304,7 +53374,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218202500 +0900" stop="20261218204500 +0900" channel="TJB 대전방송">
+  <programme start="20261218202500 +0900" stop="20261218204500 +0900" channel="TJB">
     <title lang="ko">TJB 8 뉴스</title>
     <desc lang="ko">TJB 8 뉴스
 등급 : 전체 관람가</desc>
@@ -53312,7 +53382,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218204500 +0900" stop="20261218205000 +0900" channel="TJB 대전방송">
+  <programme start="20261218204500 +0900" stop="20261218205000 +0900" channel="TJB">
     <title lang="ko">TJB AI 날씨와 생활</title>
     <desc lang="ko">TJB AI 날씨와 생활
 등급 : 전체 관람가</desc>
@@ -53320,7 +53390,7 @@
       <value>전체 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218205000 +0900" stop="20261218215000 +0900" channel="TJB 대전방송">
+  <programme start="20261218205000 +0900" stop="20261218215000 +0900" channel="TJB">
     <title lang="ko">궁금한 이야기 Y</title>
     <desc lang="ko">궁금한 이야기 Y
 등급 : 15세 이상 관람가</desc>
@@ -53328,7 +53398,7 @@
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218215000 +0900" stop="20261218231000 +0900" channel="TJB 대전방송">
+  <programme start="20261218215000 +0900" stop="20261218231000 +0900" channel="TJB">
     <title lang="ko">굿파트너 2</title>
     <desc lang="ko">굿파트너 2
 등급 : 15세 이상 관람가</desc>
@@ -53336,7 +53406,7 @@
       <value>15세 이상 관람가</value>
     </rating>
   </programme>
-  <programme start="20261218231000 +0900" stop="20261219000000 +0900" channel="TJB 대전방송">
+  <programme start="20261218231000 +0900" stop="20261219000000 +0900" channel="TJB">
     <title lang="ko">무엇이든 해줄 지니 비서진</title>
     <desc lang="ko">무엇이든 해줄 지니 비서진
 등급 : 15세 이상 관람가</desc>
@@ -54971,11 +55041,9 @@
     </rating>
   </programme>
   <programme start="20261216130000 +0900" stop="20261216140000 +0900" channel="JIBS 제주방송">
-    <title lang="ko">보석이네 건강 수다 (재)</title>
-    <desc lang="ko">보석이네 건강 수다 (재)
-방송 : 재방송
+    <title lang="ko">보석이네 건강 수다</title>
+    <desc lang="ko">보석이네 건강 수다
 등급 : 12세 이상 관람가</desc>
-    <previously-shown />
     <rating system="KR">
       <value>12세 이상 관람가</value>
     </rating>
@@ -56594,10 +56662,11 @@
 방송 : 재방송
 회차 : 1회
 출연 : 홍진경,서인영,이선빈,이연
-제작 : 권찬영,엄민아,강희연,김윤경,홍지수,김재현,김건아
+제작 : 윤기봉,권찬영,엄민아,강희연,김윤경,홍지수,김재현,김건아
 등급 : 전체 관람가
 “독기 : 매우 사납고 모진 기운” 대한민국은 지금 ‘독기 과포화’ 사회! 도시 사람들의 영원한 숙적인 ‘독기’를 빼기 위한 프로젝트가 시작된다. 대한민국에서 가장 밀도 높은 독기를 가진 홍진경·서인영·이선빈·이연! 세상에서 가장 독한 그녀들이 대자연에 던져지는 실험 일명 산독기 프로젝트! '광활한 대자연 속에서 온몸으로 부딪히면 독기가 빠질까?' 산을 오르고, 뛰고, 버티고, 날고! 도시에서 얻은 독기를 산티비티를 통해 빼보자! 독기가 빠지거나, 바짝 오르거나! 대자연 아래 좋은 기운 찾아 떠나는 피지컬 트립 '산독기 프로젝트'</desc>
     <credits>
+      <director>윤기봉</director>
       <director>권찬영</director>
       <director>엄민아</director>
       <director>강희연</director>
@@ -56881,10 +56950,11 @@
 방송 : 재방송
 회차 : 1회
 출연 : 홍진경,서인영,이선빈,이연
-제작 : 권찬영,엄민아,강희연,김윤경,홍지수,김재현,김건아
+제작 : 윤기봉,권찬영,엄민아,강희연,김윤경,홍지수,김재현,김건아
 등급 : 전체 관람가
 “독기 : 매우 사납고 모진 기운” 대한민국은 지금 ‘독기 과포화’ 사회! 도시 사람들의 영원한 숙적인 ‘독기’를 빼기 위한 프로젝트가 시작된다. 대한민국에서 가장 밀도 높은 독기를 가진 홍진경·서인영·이선빈·이연! 세상에서 가장 독한 그녀들이 대자연에 던져지는 실험 일명 산독기 프로젝트! '광활한 대자연 속에서 온몸으로 부딪히면 독기가 빠질까?' 산을 오르고, 뛰고, 버티고, 날고! 도시에서 얻은 독기를 산티비티를 통해 빼보자! 독기가 빠지거나, 바짝 오르거나! 대자연 아래 좋은 기운 찾아 떠나는 피지컬 트립 '산독기 프로젝트'</desc>
     <credits>
+      <director>윤기봉</director>
       <director>권찬영</director>
       <director>엄민아</director>
       <director>강희연</director>
