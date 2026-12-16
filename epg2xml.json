@@ -14,24 +14,24 @@
   "SK": {
     "ENABLED": true,
     "MY_CHANNELS": [
-      { "Name": "GS MY SHOP", "No": "999", "ServiceId": "343", "Category": "홈쇼핑" },
+      { "Name": "GS MY SHOP", "No": "31", "ServiceId": "343", "Category": "홈쇼핑" },
       { "Name": "현대홈쇼핑+Shop", "No": "39", "ServiceId": "337", "Category": "홈쇼핑" },
       { "Name": "롯데OneTV", "No": "33", "ServiceId": "344", "Category": "홈쇼핑" },
       { "Name": "신세계쇼핑", "No": "19", "ServiceId": "339", "Category": "홈쇼핑" },
       { "Name": "쇼핑엔티", "No": "29", "ServiceId": "336", "Category": "홈쇼핑" },
       { "Name": "홈&쇼핑", "No": "12", "ServiceId": "327", "Category": "홈쇼핑" },
-      { "Name": "W쇼핑", "No": "37", "ServiceId": "342", "Category": "홈쇼핑" }
+      { "Name": "W쇼핑", "No": "999", "ServiceId": "342", "Category": "홈쇼핑" }
     ]
   },
   "DAUM": {
     "ENABLED": true,
     "MY_CHANNELS": [
-      { "Name": "CJ온스타일", "ServiceId": "케이블 CJ온스타일", "Category": "홈쇼핑" },
-      { "Name": "공영쇼핑", "ServiceId": "케이블 공영쇼핑", "Category": "홈쇼핑" },
-      { "Name": "GS SHOP", "ServiceId": "케이블 GS SHOP", "Category": "홈쇼핑" },
-      { "Name": "현대홈쇼핑", "ServiceId": "케이블 현대홈쇼핑", "Category": "홈쇼핑" },
-      { "Name": "롯데홈쇼핑", "ServiceId": "케이블 롯데홈쇼핑", "Category": "홈쇼핑" },
-      { "Name": "NS홈쇼핑", "ServiceId": "케이블 NS홈쇼핑", "Category": "홈쇼핑" }
+      { "Name": "CJ온스타일", "ServiceId": "케이블 CJ온스타일", "Category": "케이블" },
+      { "Name": "공영쇼핑", "ServiceId": "케이블 공영쇼핑", "Category": "케이블" },
+      { "Name": "GS SHOP", "ServiceId": "케이블 GS SHOP", "Category": "케이블" },
+      { "Name": "현대홈쇼핑", "ServiceId": "케이블 현대홈쇼핑", "Category": "케이블" },
+      { "Name": "롯데홈쇼핑", "ServiceId": "케이블 롯데홈쇼핑", "Category": "케이블" },
+      { "Name": "NS홈쇼핑", "ServiceId": "케이블 NS홈쇼핑", "Category": "케이블" }
     ]
   },
   "NAVER": {
@@ -77,31 +77,31 @@
       { "Name": "G1 방송", "ServiceId": "814614", "Category": "지상파" },
       { "Name": "JTV 전주방송", "ServiceId": "814661", "Category": "지상파" },
       { "Name": "KBC 광주방송", "ServiceId": "814652", "Category": "지상파" },
-      { "Name": "TJB 대전방송", "ServiceId": "814671", "Category": "지상파" },
+      { "Name": "TJB", "ServiceId": "814671", "Category": "지상파" },
       { "Name": "KNN 부산경남방송", "ServiceId": "814628", "Category": "지상파" },
       { "Name": "UBC 울산방송", "ServiceId": "814694", "Category": "지상파" },
       { "Name": "JIBS 제주방송", "ServiceId": "814703", "Category": "지상파" },
-      { "Name": "CJ온스타일플러스", "ServiceId": "18608759", "Category": "홈쇼핑" },
-      { "Name": "NS Shop+", "ServiceId": "29770878", "Category": "홈쇼핑" }
+      { "Name": "CJ온스타일플러스", "ServiceId": "18608759", "Category": "케이블" },
+      { "Name": "NS Shop+", "ServiceId": "29770878", "Category": "케이블" }
     ]
   },
   "KBS": {
     "ENABLED": true,
     "MY_CHANNELS": [
-      { "Name": "KBS WORLD", "ServiceId": "14", "Category": "케이블", "Icon_url": "https://padmin.static.kbs.co.kr/live/2025/2/3/1738538621754_433764.png" }
+      { "Name": "KBS WORLD", "ServiceId": "14", "Category": "KBS", "Icon_url": "https://padmin.static.kbs.co.kr/live/2025/2/3/1738538621754_433764.png" }
     ]
   },
   "MBC": {
     "ENABLED": true,
     "MY_CHANNELS": [
-      { "Name": "MBC", "ServiceId": "MBC", "Category": "지상파" },
-      { "Name": "MBC NET", "ServiceId": "MBCNET", "Category": "케이블" }
+      { "Name": "MBC", "ServiceId": "MBC", "Category": "TV" },
+      { "Name": "MBC NET", "ServiceId": "MBCNET", "Category": "MBCPLUS" }
     ]
   },
   "SBS": {
     "ENABLED": true,
     "MY_CHANNELS": [
-      { "Name": "SBS", "ServiceId": "S01", "Category": "지상파" }
+      { "Name": "SBS", "ServiceId": "S01", "Category": "TV" }
     ]
   },
   "KT": {
