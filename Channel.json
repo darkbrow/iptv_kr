@@ -1,7 +1,7 @@
 {
   "SK": {
-    "UPDATED": "2026-12-16T15:07:21.503729",
-    "TOTAL": 268,
+    "UPDATED": "2026-12-17T10:48:29.705061",
+    "TOTAL": 267,
     "CHANNELS": [
       { "Name": "SBS", "No": "5", "ServiceId": "14", "Category": "지상파/종편" },
       { "Name": "KBS2", "No": "7", "ServiceId": "12", "Category": "지상파/종편" },
@@ -152,7 +152,6 @@
       { "Name": "ETN연예TV", "No": "117", "ServiceId": "897", "Category": "연예/오락" },
       { "Name": "다문화TV", "No": "119", "ServiceId": "448", "Category": "연예/오락" },
       { "Name": "SBS NEX", "No": "124", "ServiceId": "909", "Category": "연예/오락" },
-      { "Name": "InUltra", "No": "125", "ServiceId": "890", "Category": "연예/오락" },
       { "Name": "슬로우 TV", "No": "127", "ServiceId": "453", "Category": "연예/오락" },
       { "Name": "THE M", "No": "200", "ServiceId": "883", "Category": "연예/오락" },
       { "Name": "GMTV", "No": "201", "ServiceId": "671", "Category": "연예/오락" },
@@ -246,8 +245,8 @@
       { "Name": "KTV", "No": "64", "ServiceId": "222", "Category": "교육/공공/종교" },
       { "Name": "국회방송", "No": "65", "ServiceId": "221", "Category": "교육/공공/종교" },
       { "Name": "EBS2", "No": "95", "ServiceId": "63", "Category": "교육/공공/종교" },
+      { "Name": "플레이런TV", "No": "181", "ServiceId": "824", "Category": "교육/공공/종교" },
       { "Name": "JEI 재능 English", "No": "192", "ServiceId": "825", "Category": "교육/공공/종교" },
-      { "Name": "플레이런TV", "No": "193", "ServiceId": "824", "Category": "교육/공공/종교" },
       { "Name": "EBS English", "No": "194", "ServiceId": "822", "Category": "교육/공공/종교" },
       { "Name": "EBS +1", "No": "195", "ServiceId": "820", "Category": "교육/공공/종교" },
       { "Name": "EBS +2", "No": "196", "ServiceId": "821", "Category": "교육/공공/종교" },
@@ -274,7 +273,7 @@
     ]
   },
   "DAUM": {
-    "UPDATED": "2026-12-16T15:07:21.503745",
+    "UPDATED": "2026-12-17T10:48:29.705075",
     "TOTAL": 415,
     "CHANNELS": [
       { "Name": "KBS1", "ServiceId": "지상파 KBS1", "Category": "지상파" },
@@ -695,7 +694,7 @@
     ]
   },
   "NAVER": {
-    "UPDATED": "2026-12-16T15:07:21.503750",
+    "UPDATED": "2026-12-17T10:48:29.705078",
     "TOTAL": 473,
     "CHANNELS": [
       { "Name": "KBS1", "ServiceId": "814574", "Category": "지상파" },
@@ -1174,7 +1173,7 @@
     ]
   },
   "KBS": {
-    "UPDATED": "2026-12-16T15:07:21.503753",
+    "UPDATED": "2026-12-17T10:48:29.705079",
     "TOTAL": 79,
     "CHANNELS": [
       { "Name": "1TV", "ServiceId": "11", "Category": "KBS", "Icon_url": "https://padmin.static.kbs.co.kr/live/2025/2/3/1738538621612_433742.png" },
@@ -1259,11 +1258,10 @@
     ]
   },
   "MBC": {
-    "UPDATED": "2026-12-16T15:07:21.503756",
-    "TOTAL": 10,
+    "UPDATED": "2026-12-17T10:48:29.705080",
+    "TOTAL": 9,
     "CHANNELS": [
       { "Name": "MBC", "ServiceId": "MBC", "Category": "TV" },
-      { "Name": "표준FM", "ServiceId": "FM", "Category": "RADIO" },
       { "Name": "표준FM", "ServiceId": "FM", "Category": "RADIO" },
       { "Name": "FM4U", "ServiceId": "FM4U", "Category": "RADIO" },
       { "Name": "MBC every1", "ServiceId": "P_everyone", "Category": "MBCPLUS" },
@@ -1275,7 +1273,7 @@
     ]
   },
   "SBS": {
-    "UPDATED": "2026-12-16T15:07:21.503759",
+    "UPDATED": "2026-12-17T10:48:29.705081",
     "TOTAL": 11,
     "CHANNELS": [
       { "Name": "SBS", "ServiceId": "S01", "Category": "TV" },
