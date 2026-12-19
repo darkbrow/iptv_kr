@@ -1,6 +1,6 @@
 {
   "SK": {
-    "UPDATED": "2026-12-18T10:24:48.305447",
+    "UPDATED": "2026-12-19T09:56:49.924204",
     "TOTAL": 267,
     "CHANNELS": [
       { "Name": "SBS", "No": "5", "ServiceId": "14", "Category": "지상파/종편" },
@@ -273,12 +273,12 @@
     ]
   },
   "DAUM": {
-    "UPDATED": "2026-12-18T10:24:48.305460",
+    "UPDATED": "2026-12-19T09:56:49.924215",
     "TOTAL": 0,
     "CHANNELS": []
   },
   "NAVER": {
-    "UPDATED": "2026-12-18T10:24:48.305462",
+    "UPDATED": "2026-12-19T09:56:49.924218",
     "TOTAL": 473,
     "CHANNELS": [
       { "Name": "KBS1", "ServiceId": "814574", "Category": "지상파" },
@@ -757,7 +757,7 @@
     ]
   },
   "KBS": {
-    "UPDATED": "2026-12-18T10:24:48.305464",
+    "UPDATED": "2026-12-19T09:56:49.924219",
     "TOTAL": 79,
     "CHANNELS": [
       { "Name": "1TV", "ServiceId": "11", "Category": "KBS", "Icon_url": "https://padmin.static.kbs.co.kr/live/2025/2/3/1738538621612_433742.png" },
@@ -842,7 +842,7 @@
     ]
   },
   "MBC": {
-    "UPDATED": "2026-12-18T10:24:48.305465",
+    "UPDATED": "2026-12-19T09:56:49.924221",
     "TOTAL": 9,
     "CHANNELS": [
       { "Name": "MBC", "ServiceId": "MBC", "Category": "TV" },
@@ -857,7 +857,7 @@
     ]
   },
   "SBS": {
-    "UPDATED": "2026-12-18T10:24:48.305466",
+    "UPDATED": "2026-12-19T09:56:49.924222",
     "TOTAL": 11,
     "CHANNELS": [
       { "Name": "SBS", "ServiceId": "S01", "Category": "TV" },
